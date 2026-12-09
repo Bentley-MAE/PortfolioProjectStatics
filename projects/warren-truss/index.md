@@ -13,11 +13,17 @@ A 12 m pedestrian bridge uses two identical A36 steel Warren trusses, 2 m high a
 
 ## Geometry and loading
 
-![Truss geometry and member forces]({{ '/assets/truss.svg' | relative_url }})
+![Hand-drawn side elevation]({{ '/assets/side-elevation.png' | relative_url }})
+
+*Figure 1. Hand-drawn side elevation of the selected Warren truss.*
 
 Joint coordinates (m): A (0,0), B (4,0), C (2,2), D (6,2), E (8,0), F (10,2), G (12,0). Pin at A, roller at G. Five horizontal members of 4 m and six diagonals of 2.8284 m give 36.9706 m total length per truss.
 
 The 30 kN pedestrian load is split equally, giving 1.25 kN/m per truss. A36 steel has E = 200 GPa, yield strength 250 MPa and density 7860 kg/m³. Area = 2025 mm²; I = 341718.75 mm⁴. Member weight per length is 0.15614 kN/m. Half of each member weight is assigned to each end.
+
+![Hand-drawn free-body diagram]({{ '/assets/free-body.png' | relative_url }})
+
+*Figure 2. Applied nodal loads and support reactions including self-weight.*
 
 | Joint | Pedestrian (kN) | Self-weight (kN) | Total (kN) |
 |---|---:|---:|---:|
@@ -91,4 +97,12 @@ The baseline design is feasible within the idealized planar model. Smaller tensi
 
 ## Final engineering drawing
 
-To be added.
+The side elevation in Figure 1 and the following conceptual views document the final geometry.
+
+![Hand-drawn top view]({{ '/assets/top-view.png' | relative_url }})
+
+*Figure 3. Top view showing the 12 m span and 2 m width.*
+
+![Hand-drawn end view]({{ '/assets/end-view.png' | relative_url }})
+
+*Figure 4. End view showing the two longitudinal trusses and deck level.*
